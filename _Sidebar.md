@@ -1,5 +1,5 @@
  # سالیدیتی
-* خانه
+* [خانه ](https://github.com/sarabavifard/solidity/wiki)
 * شروع 
 * ترجمه‌ها
 * فهرست
