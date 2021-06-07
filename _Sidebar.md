@@ -1,6 +1,6 @@
  # سالیدیتی
 * [خانه ](https://github.com/sarabavifard/solidity/wiki)
-* شروع 
+* [شروع ](https://github.com/sarabavifard/solidity/wiki/%D8%B4%D8%B1%D9%88%D8%B9)
 * ترجمه‌ها
 * فهرست
 * مقدمه‌ای بر قراداد‌های هوشمند 
