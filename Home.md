@@ -5,7 +5,7 @@
 <div lang="fa" dir="rtl">
 سالیدیتی (Solidity) یک زبان شیء گرا (object-oriented) و سطح بالا (high-level) برای پیاده سازی قراردادهای هوشمند می‌باشد. قرارداد‌های هوشمند، برنامه‌هایی هستند که رفتار اکانت ها در  داخل حالت اتریوم (Ethereum state)کنترل می‌کنند.
 
-سالیدیتی یک زبان آکلادی [(curly-bracket language)](https://en.wikipedia.org/wiki/List_of_programming_languages_by_type#Curly-bracket_languages) می‌باشد. از زبان ++C  و پایتون و جاوا اسکریپت تأثیر گرفته و برای هدف قراردادن EVM یا ماشین مجازی اتریوم (Ethereum Virtual Machine (EVM)) طراحی شده‌است.
+سالیدیتی یک زبان آکلادی [(curly-bracket language)](https://en.wikipedia.org/wiki/List_of_programming_languages_by_type#Curly-bracket_languages) می‌باشد. از زبان‌های ++C  ، پایتون و جاوا اسکریپت تأثیر گرفته و برای هدف قراردادن EVM یا ماشین مجازی اتریوم (Ethereum Virtual Machine (EVM)) طراحی شده‌است.
 
 سالیدیتی از نوع استاتیک (statically typed) می باشد، از ویژگی‌هایی مانند ارث بری (inheritance)، کتابخانه‌ها (libraries) و انواع تایپ‌های پیچیده تعریف شده توسط کاربر (complex user-defined types) پشتیبانی می‌کند.
 
