@@ -2,7 +2,7 @@
 
 Persian translation by @bitcode00 team
 
-@sarabavifard
+@saracodic
 
 @firildax
 
